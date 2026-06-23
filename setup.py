@@ -16,7 +16,7 @@ setup(
         "pizzapi==0.0.3",
         "jupyter==1",
         "argparse==1.1",
-        "msgpack==0.5.6"
+        "msgpack==1.2.1"
     ],
     include_package_data=True,
     description="A button on Jupyter's toolbar for pizza",
